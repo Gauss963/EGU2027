@@ -1,0 +1,89 @@
+\documentclass[a4paper, 12pt, oneside, onecolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{systeme}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{gensymb}
+\usepackage{indentfirst}
+\usepackage{esint}
+\usepackage{harpoon}
+\usepackage{relsize}
+\usepackage{cite}
+\usepackage{multicol}
+\usepackage[useregional]{datetime2}
+\usepackage[colorlinks = true, linkcolor = blue, hypertexnames = true]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    allcolors=blue	
+}
+\usepackage[super, square]{natbib}
+\usepackage{lipsum}
+\usepackage{epstopdf}
+\usepackage{subfig}
+\usepackage[subfigure]{tocloft}
+\usepackage[affil-it]{authblk}
+\usepackage{siunitx}
+
+
+\newcommand{\cald}{{\rm d}}
+\renewcommand\thesection{\Roman{section}}
+\renewcommand{\thesubsection}{\thesection.\Roman{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\Roman{subsubsection}}
+\newcommand{\keywords}[1]{\textbf{Keywords:} #1}
+
+\geometry{a4paper, scale = 0.90}
+\linespread{1.4}
+\setlength{\parindent}{2em}
+
+
+% \title{Different Slip-weakening Behavior in Laboratory Earthquakes}
+\title{Complex Weakening of Finite Faults Emerging from Simple Local Friction}
+\author[$\dagger$]{Gauss~T.~Chang}
+\author[$\dagger$]{Chun-Yu~Ke}
+\affil[$\dagger$]{Department of Civil Engineering, National Taiwan University, Taipei, Taiwan}
+%\affil[$\ast$]{Corresponding Author: \texttt{R14521220@ntu.edu.tw}}
+\date{\today}
+\begin{document}
+\maketitle
+\keywords{Laboratory Earthquakes, Earthquake Rupture Processes, LEFM, Cohesive zone model, PMMA fault}
+
+\begin{abstract}
+Earthquakes arise from rapid slip along faults, and such dynamic processes are well described by linear elastic fracture mechanics (LEFM). In recent years, this framework has been extended to laboratory earthquakes in an effort to bridge laboratory and natural observations. However, laboratory and natural earthquakes differ by orders of magnitude in spatial scale and event size, and differences in boundary conditions further challenge the direct applicability of laboratory results to natural systems.
+
+To investigate earthquake energy budgets under controlled conditions, we have developed a dm-scale single-direct-shear polymethyl methacrylate (PMMA) fault system consisting of a stationary and a moving block, subjected to independently controlled normal and shear loading. Normal stresses of 2-8 MPa are applied over a 50 cm * 5 cm fault area, while a constant shear loading rate is imposed on the moving block at the load point, promoting spontaneous rupture nucleation. A dense strain gauge array instrumented within 2 mm of the fault enables direct measurement of dynamic strain during rupture nucleation, propagation, and arrest, as well as estimation of on-fault weakening behavior. Preliminary results reveal a secondary weakening stage following the initial friction drop, with significantly larger amplitude that substantially increases apparent breakdown work and modifies source-time functions and far-field seismic radiation.
+
+To interpret experimental observations, we perform finite-element simulations that explicitly incorporate the experimental geometry, elastic properties, and boundary conditions. Comparisons between numerical and measured strain fields allow us to examine rupture dynamics, energy localization, and the partitioning between fault dissipation and rigid-body-motion-induced apparatus unloading, and to assess the extent to which laboratory earthquakes satisfy LEFM assumptions, identifying deviations arising from finite-size effects.
+
+While secondary weakening may be attributed to complex frictional constitutive behavior, our results highlight that energy release associated with rigid-body motion of the experimental blocks and apparatus unloading-a mechanism with no obvious direct analogue in natural earthquakes-plays a key role. As a consequence, energy release in laboratory earthquakes is often spatially non-localized, in contrast to the highly localized rupture processes assumed in LEFM descriptions of natural events.
+\end{abstract}
+
+%\section*{Aiming For}
+%\begin{itemize}
+%	\item Complex \& General (CG)
+%	\item Session ID: S-CG56
+%	\item Page: \url{https://www.jpgu.org/meeting_e2026/sessionlist_en/detail/S-CG56.html}
+%	\item On-site Poster Coretime: 
+%\end{itemize}
+%Growing evidence of geophysical observations has demonstrated that earthquake faults host a broad spectrum of slip modes from slow to unstable fast slip, which may lead to complexity in the nucleation process, rupture behavior, and slip and energy distribution. This discovery has boosted up vigorous discussions about the connection between slow and fast earthquakes including large earthquakes. How and when does a slow earthquake become a fast earthquake? What geological and geophysical structural differences distinguish slow earthquakes from fast ones? To answer these fundamental questions, it is particularly important to proceed further global and interdisciplinary research through the integration of geophysics, seismology, geodesy, geology, and physics. Advancements in measurement technology, the application of information science and statistical methods to seismic big data, and the utilization of high-performance computing are required as key ingredients in accelerating the integration. In addition, various subduction zone phenomena, including earthquakes, volcanic eruptions, and surface processes , often occur as a cascading series of events, necessitating a system-wide, integrative approach. This session encourages presentations shedding light on geophysical observations, data analysis, field studies, laboratory experiments, numerical modeling, and theoretical studies, as well as comparative investigations across onshore fault zones and multiple subduction systems. We also welcome contributions from cutting-edge science and technology fields that explore development of novel measurements, data-driven analysis, and large-scale computation that are relevant to our understanding of slow and fast earthquakes and other subduction zone phenomena. This session is organized by the JpGU Science of Slow and Fast Earthquake Focus Group and the SZ4D initiative.
+%\section*{Acknowledgement}
+%The successful completion of this research was made possible by the academic resources and advanced research infrastructure provided by the National Center for High-Performance Computing, National Institutes of Applied Research (NIAR), Taiwan. We gratefully acknowledge their invaluable support.\cite{Ke2022}
+%\nocite{*}
+%\bibliographystyle{unsrt}
+%\bibliography{./bibliography.bib}
+
+\end{document}
+
+
+
+
+
+
+
+
+
