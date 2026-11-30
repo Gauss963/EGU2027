@@ -1,1 +1,17 @@
 # EGU2027
+
+Materials for EGU General Assembly 2027 (Vienna & online, 4–9 April 2027).
+
+- `Abstract/` — abstract EGU27-896 (SM4.1), LaTeX source and PDF
+- `timeline.tex` / `timeline.pdf` — all key EGU27 dates and my deadlines
+- `EGU_2027_meeting_notes_v04.md` — latest meeting notes (earlier versions kept for reference)
+- `Invoice/` — APC and membership invoices
+- `NSTC Subsidy/` — travel-subsidy application documents
+
+Build all PDFs locally with Homebrew tectonic:
+
+```bash
+./build-all.sh
+```
+
+GitHub Actions (`.github/workflows/build.yml`) runs the same script on every push to `main` that touches `.tex`/`.bib` files and commits changed PDFs back.
