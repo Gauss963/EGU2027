@@ -20,7 +20,7 @@
 | Copernicus user ID | 772822 |
 | Dashboard | https://meetingorganizer.copernicus.org/EGU27/dashboard |
 
-完整時程見 `timeline.tex` / `timeline.pdf`。
+完整時程與待辦見 `Checklist/timeline.pdf` 與 `Checklist/Checklist.pdf`。
 
 ---
 

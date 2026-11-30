@@ -1,0 +1,172 @@
+\documentclass[a4paper, 11pt, oneside]{article}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\geometry{a4paper, margin = 2cm}
+\setlength{\parindent}{0pt}
+\setlist{nosep, leftmargin = 1.5em}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\chk}{$\square$}
+\newcommand{\done}{$\boxtimes$}
+\newcommand{\todo}[1]{\textcolor{red}{#1}}
+\newcommand{\released}{\textcolor{ForestGreen}{\textbf{released}}}
+\newcommand{\notreleased}{\textcolor{red}{\textbf{not released yet}}}
+
+\newcommand{\Notrequired}{\textcolor{ForestGreen}{\textbf{Not required}}}
+\newcommand{\Optional}{\textcolor{ForestGreen}{\textbf{Optional}}}
+\newcommand{\paid}{\textcolor{ForestGreen}{\textbf{paid}}}
+\newcommand{\Required}{\textcolor{red}{\textbf{Required}}}
+\newcommand{\unverified}{\textcolor{red}{\textsuperscript{\textdagger}}}
+
+% One stage = one checklist table
+\newenvironment{checklist}{%
+  \par\smallskip
+  \tabularx{\textwidth}{@{}l >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X@{}}
+  \toprule
+  & \textbf{Item} & \textbf{Requirement / note} \\
+  \midrule}{%
+  \bottomrule
+  \endtabularx\par\medskip}
+
+\title{EGU General Assembly 2027 Checklist\\\large Vienna \& online, 4--9 April 2027}
+\author{Gauss T. Chang}
+\date{Checked against egu27.eu and Copernicus emails on 2026/11/30}
+
+\begin{document}
+\maketitle
+
+\section*{Overview}
+
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X l@{}}
+\toprule
+\textbf{Stage} & \textbf{Deadline} & \textbf{Cost} & \textbf{Status} \\
+\midrule
+1 Membership 2027      & before submission          & \texteuro10 (student) \paid       & done Nov 30 \\
+2 Abstract EGU27-896   & Jan 12, 2027, 13:00 CET    & APC \texteuro42.02 net \paid      & submitted Nov 30 \\
+3 Travel support (ECSTS) & Dec 1, 2026, 13:00 CET   & ---                               & applied; result Jan 11 \\
+4 Acceptance           & Feb 4--5, 2027             & ---                               & waiting \\
+5 Registration         & Mar 1, 2027, 13:00 CET\unverified & \texteuro160 on-site (master student) & \notreleased \\
+6 NSTC subsidy         & see \S6                    & ---                               & prepare \\
+7 Travel \& stay       & ---                        & flight, hotel                     & open \\
+8 Presentation         & Mar 10 -- Apr 30, 2027     & ---                               & after Mar 1 \\
+9 After the conference & ---                        & ---                               & --- \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{Abstract:} EGU27-896, ``Complex Weakening of Finite Faults Emerging from Simple Local Friction'', Gauss Chang and Chun-Yu Ke (NTU Civil Engineering), session \textbf{SM4.1} -- Source physics of earthquakes and insights into slow-to-fast earthquakes.\\
+\textbf{Login:} Copernicus user ID 772822,\newline \url{https://meetingorganizer.copernicus.org/EGU27/dashboard}.\\
+\textbf{Contact:} \texttt{egu27@copernicus.org} (abstracts, registration, support).
+
+% ------------------------------------------------------------------
+\section{EGU Membership 2027}
+Required: only 2027 EGU members may submit abstracts. \quad Fee: \texteuro10 (student) --- \paid\ Nov 30, 2026.
+
+\begin{checklist}
+\done & Student membership 2027 & Invoice EGU-MEM-2026-29170, \texteuro10.00, credit card, Nov 30 \\
+\done & Membership certificate & Emailed Nov 30 (\texttt{egu-2027-membership-card\_user772822.pdf}) \\
+\done & Invoice saved & \texttt{Invoice/invoice\_EGU-MEM-2026-29170.pdf} \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{Abstract EGU27-896}
+Deadline: \textbf{Jan 12, 2027, 13:00 CET} (= 20:00 TST). \quad APC: \texteuro50 gross / \texteuro42.02 net --- \paid\ (not refundable on withdrawal or rejection).
+
+\begin{checklist}
+\done & Abstract submitted & Nov 30, 2026, to SM4.1 \\
+\done & APC invoice & \texttt{Invoice/invoice\_EGU27-ASG-2026-1151.pdf}; VAT reverse charge \\
+\done & Source in repo & \texttt{Abstract/EGU2027\_Abstract.tex}; title and authors match the confirmation email \\
+\chk & Final proofread & Edit on the dashboard by \todo{Jan 12, 13:00 CET}; after that, content changes need convener approval until Mar 1, then frozen \\
+\chk & Session check & Jan 13: small sessions withdrawn; confirm EGU27-896 is still in SM4.1 (or where it was moved) \\
+\chk & Acceptance letter & Feb 4--5, 2027 \\
+\chk & Presentation type & Oral / poster / PICO decided Feb 9--17; letter of schedule Mar 1 \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{Roland Schlich Travel Support (ECSTS)}
+Deadline: \textbf{Dec 1, 2026, 13:00 CET} --- applied with EGU27-896 on Nov 30. \quad Outcome: \textbf{Jan 11, 2027}\unverified.
+
+\begin{checklist}
+\done & Eligibility & Contact, first and presenting author of EGU27-896; Early Career Scientist (student) on Jan 1, 2027 \\
+\done & Application & Acknowledged in the confirmation email \\
+\chk & Outcome & Jan 11 (support page says ``by 9 January'') \\
+\chk & If granted & Registration fee waived; APC refunded; travel support up to \texteuro400 (committee decides). \todo{Must attend on site and present.} \\
+\chk & If not granted & Register at the early rate by Mar 1 (\S5) \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{EGU EDI Participation Support} \Optional
+
+Deadline: \textbf{Feb 5, 2027, 23:59 CET} (= Feb 6, 06:59 TST). \quad Notification: Feb 17.
+
+\begin{checklist}
+\chk & Decide whether to apply & For EDI-related financial barriers (care duties, disability, no institutional support) \\
+\chk & Amount & Max \texteuro650 per person, of which travel $\le$ \texteuro400; total budget \texteuro75,000 \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{Registration} \notreleased
+
+Early rate until \textbf{Mar 1, 2027, 13:00 CET}\unverified\ (milestones page says Mar 8, 13:00 CEST; plan for Mar 1). \quad Opening: ``as soon as possible''.
+
+\begin{checklist}
+\chk & Check if waived & If ECSTS is granted, the fee is waived --- do not pay twice \\
+\chk & Category & Undergraduate or master student: on-site week ticket \texteuro160 (early = standard; no day ticket); virtual free \\
+\chk & Proof of status & Student certificate (NTU enrolment certificate, English) \\
+\chk & Register & On-site, by \todo{Mar 1, 13:00 CET} \\
+\chk & Cancellation & Refund only if notified by Mar 1 (\texteuro50 fee); on-site / virtual change by Mar 1 (\texteuro50) \\
+\chk & Name badge & Includes Vienna core-zone transport ticket, Apr 4--10 (not airport) \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{NSTC Subsidy}
+Documents in \texttt{NSTC Subsidy/}. Past NTU Civil Engineering awards for EGU26: NT\$40,000--50,000.
+
+\begin{checklist}
+\chk & Rules & Read the NSTC rules (amended 2023-03-16, PDF in the folder) for the application window and eligibility\unverified \\
+\chk & Supporting documents & JpGU 2025 and JpGU--AGU 2026 acceptance letters, SCG56-44, SSS05-12 (supporting-documents subfolder) \\
+\chk & EGU27 documents & Abstract EGU27-896, acceptance letter (Feb 4--5), letter of schedule (Mar 1), invoices \\
+\chk & Report after return & Follow the attendance-report example PDF \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{Travel and Stay}
+
+\begin{checklist}
+\chk & Flights & Taipei -- Vienna; arrive by Apr 3 (conference starts Sun Apr 4) \\
+\chk & Accommodation & Near ACV or on U1 (Kaiserm\"uhlen--VIC, Praterstern, Schwedenplatz, Stephansplatz); check free cancellation and city tax \\
+\chk & Entry & Taiwan passport: Schengen visa-free short stay; check EU ETIAS status before travel\unverified \\
+\chk & Letter of invitation & Only if needed; request by Mar 8, 13:00 \\
+\chk & Insurance & Travel / health insurance for the trip \\
+\chk & Receipts & Keep boarding passes, receipts and invoices for NSTC and ECSTS reimbursement \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{Presentation}
+Format known on \textbf{Mar 1, 2027} (letter of schedule). \quad Upload window: \textbf{Mar 10 -- Apr 30, 2027}.
+
+\begin{checklist}
+\chk & Check guidelines & Talk length, poster size, PICO format (not yet published) \\
+\chk & Slides / poster & Use \texttt{Slide/template\_egu27\_logo.svg} \\
+\chk & Upload & Presentation file and supplementary material, Mar 10 -- Apr 30 \\
+\chk & Personal programme & Build in the online programme; note the SM4.1 slot \\
+\chk & Conduct & No photos or recordings of others' work without permission \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{After the Conference}
+
+\begin{checklist}
+\chk & ECSTS reimbursement & Follow the instructions in the support letter, if granted \\
+\chk & NSTC report & Submit the attendance report (see the example PDF) \\
+\chk & Materials & Commit final slides / poster to this repo \\
+\end{checklist}
+
+\end{document}

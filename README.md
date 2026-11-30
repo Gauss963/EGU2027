@@ -3,7 +3,8 @@
 Materials for EGU General Assembly 2027 (Vienna & online, 4–9 April 2027).
 
 - `Abstract/` — abstract EGU27-896 (SM4.1), LaTeX source and PDF
-- `timeline.tex` / `timeline.pdf` — all key EGU27 dates and my deadlines
+- `Checklist/timeline.tex` — all key EGU27 dates, Taiwan-time deadlines, fees
+- `Checklist/Checklist.tex` — step-by-step checklist (membership, abstract, support, registration, NSTC, travel, presentation)
 - `EGU_2027_meeting_notes_v04.md` — latest meeting notes (earlier versions kept for reference)
 - `Invoice/` — APC and membership invoices
 - `NSTC Subsidy/` — travel-subsidy application documents
