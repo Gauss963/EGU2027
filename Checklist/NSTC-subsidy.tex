@@ -1,0 +1,168 @@
+\documentclass[a4paper, 11pt, oneside]{article}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{xeCJK}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+\setCJKmainfont{PingFang TC}
+\setCJKsansfont{PingFang TC}
+\setCJKmonofont{PingFang TC}
+\xeCJKsetup{CJKecglue = {\hskip 0.15em plus 0.05em}}
+
+\geometry{a4paper, margin = 2cm}
+\setlength{\parindent}{0pt}
+\setlist{nosep, leftmargin = 1.5em}
+\renewcommand{\arraystretch}{1.3}
+
+\newcommand{\chk}{$\square$}
+\newcommand{\done}{$\boxtimes$}
+\newcommand{\todo}[1]{\textcolor{red}{#1}}
+\newcommand{\hard}[1]{\textcolor{red}{\textbf{#1}}}
+\newcommand{\soft}[1]{\textcolor{BurntOrange}{\textbf{#1}}}
+\newcommand{\Yes}{\textcolor{ForestGreen}{\textbf{可報}}}
+\newcommand{\No}{\textcolor{red}{\textbf{不可報}}}
+\newcommand{\Ask}{\textcolor{BurntOrange}{\textbf{先問}}}
+\newcommand{\unverified}{\textcolor{red}{\textsuperscript{\textdagger}}}
+
+% One stage = one checklist table
+\newenvironment{checklist}{%
+  \par\smallskip
+  \tabularx{\textwidth}{@{}l >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X@{}}
+  \toprule
+  & \textbf{項目} & \textbf{要求／說明} \\
+  \midrule}{%
+  \bottomrule
+  \endtabularx\par\medskip}
+
+\title{國科會補助研究生出席國際學術會議\\\large EGU General Assembly 2027（Vienna, 2027/04/04--09）}
+\author{Gauss T. Chang}
+\date{依國科會作業要點（112/03/16）、國外出差旅費報支要點（115/01/01 生效）、\\臺大研教組說明整理，2026/11/30}
+
+\begin{document}
+\maketitle
+
+\textbf{圖例.} \hard{紅色} = 硬性期限。\soft{橙色} = 建議期限或須先確認。
+\unverified\ = 推算或未在官方頁面找到，需向研教組／主計室確認。
+
+\section*{總覽}
+
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{階段} & \textbf{期限} & \textbf{重點} \\
+\midrule
+1 出國前申請 & \hard{2027/02/26（五）17:00}\unverified & 學術研發服務網線上送出；校方彙送國科會期限為會議首日所屬月份之前一個月之首日（3/1，逢 228 補假順延 3/2）\unverified \\
+2 接受證明 & \hard{2027/03/07 前}到國科會 & EGU 2/4--5 寄 acceptance letter，申請時即可附上 \\
+3 國科會審查 & 收件次日起一個月內 & 結果約 3 月底--4 月初，可能接近出發日 \\
+4 出國 & 2027/04/04--09 & 搭本國籍航空、經濟艙；出差申請單須在出發前簽好 \\
+5 出席報告＋線上結報 & \hard{2027/04/24（六）}（會議結束後 15 日） & 逾期且無正當理由：\hard{次一年度不得申請} \\
+6 紙本單據交系辦 & 返國後 15 日內 & 系辦 e 化報帳 $\to$ 主計室 $\to$ 研教組 $\to$ 國科會（每月彙報）$\to$ 出納撥款 \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{補助額度：}部分補助、覈實報支（實支多少報多少，不超過核定額）。自然處標準：歐美地區每人 NT\$55,000；土木所 115 年度 EGU26 核定 NT\$40,000--50,000。\\
+\textbf{限制：}每人每年度限補助一次；合著論文每篇只補助一位研究生；專款專用，不得代為出席或改參加其他會議；開會時須仍為在學研究生（已畢業者視同當年度已獲補助）。
+
+% ------------------------------------------------------------------
+\section{資格與風險}
+
+\begin{checklist}
+\done & 身分 & 臺大非在職專班碩士班在學研究生 \\
+\done & 會議 & EGU27 為國際學術組織（EGU）主辦，維也納實體＋線上 \\
+\chk & 年度次數 & 確認 2027 年度尚未用過國科會出席國際會議補助 \\
+\chk & \hard{首次發表} & 作業要點：「擬發表之論文摘要，且以首次發表之論文為限」。EGU27-896 第一段與關鍵字和 JpGU--AGU 2026 SCG56-44（2026/05/27 口頭）幾乎相同 $\to$ 申請書中寫清楚 EGU27 的新內容（有限元素模擬、與實驗應變場比對、剛體運動／儀器卸載的能量分配、LEFM 有限尺寸偏差；正應力 2--8\,MPa、應變規距斷層 2\,mm），並與指導教授討論是否把 SCG56-44 放進「有助於審查之文件」 \\
+\chk & 其他補助揭露 & ECSTS（EGU 旅費最高 \texteuro400＋免註冊費＋退 APC）若獲補助，申請與結報都要列明全部經費與各來源金額；隱匿者撤銷補助並追回 \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{出國前：線上申請（學術研發服務網）}
+截止：\hard{2027/02/26（五）17:00}\unverified（研教組：學生須於校方期限前一日 17:00 前線上送出；3/1 為 228 補假，最保守以 2/26 為準）。\\
+聯絡：研教組 胡先生 分機 409（\texttt{chinfu@ntu.edu.tw}）；送出後打電話確認學校已收件。
+
+\begin{checklist}
+\chk & 1. 個人基本資料 & 線上註冊或更新（C301）。研教組提醒：最高學歷欄填「肄業」，否則可能被國科會退件 \\
+\chk & 2. 申請書 & 線上填寫：會議名稱（中英）、日期地點、論文題目（中英）、經費需求（機票＋生活費＋註冊費估算）、其他補助來源（ECSTS） \\
+\chk & 3. 論文摘要 & EGU27-896 摘要（\texttt{Abstract/EGU2027\_Abstract.pdf}）；須為首次發表 \\
+\chk & 4. 接受證明 & EGU letter of acceptance（2/4--5）；若申請時尚無，註明「補送」，最晚會議首日四週前（\hard{3/7}）送達國科會 \\
+\chk & 5. 指導教授推薦函 & \hard{須註明外語能力}（可附 TOEFL 成績） \\
+\chk & 6. 有助於審查之文件 & 可選：JpGU 2025 SSS05-12、JpGU--AGU 2026 SCG56-44 接受通知（見 \S1 首次發表風險）、EGU27 確認信、論文全文 \\
+\chk & 審查結果 & 國科會收件次日起一個月內函復學校；留意 email／系統通知與核定補助編號 \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\section{出國前：行前準備（影響能否報帳）}
+
+\begin{checklist}
+\chk & 出差申請單 & 「國科會計畫人員國內外出差及相關費用申請單」，\hard{指導教授簽名、日期須早於出發日} \\
+\chk & 機票 & \hard{本國籍航空}（如長榮、華航台北--維也納），基礎（經濟）艙；買受人抬頭「國立臺灣大學」、統編 \textbf{03734301}；非直飛者有些系所要求附最直接航線的旅行社報價 \\
+\chk & 外籍航空 & 如必須搭外籍航空：出發前填「因公出國人員搭乘外國籍航空公司班機申請書」，經機構首長或授權代簽人核定 \\
+\chk & 保險 & 報支要點規定「應辦理保險」，保留保險費收據 \\
+\chk & 註冊費 & EGU 註冊（碩士生實體 \texteuro160），收據抬頭用臺大＋統編；若 ECSTS 獲補助則免註冊費、\No \\
+\chk & 入境 & 臺灣護照申根免簽；出發前確認 EU ETIAS 是否已上路\unverified；役男請依役政署規定辦理出境核准（如適用） \\
+\chk & 保留憑證 & 電子機票、購票證明、登機證存根（新規已不強制，但部分系所仍要求，全部保留）、所有收據與信用卡帳單 \\
+\end{checklist}
+
+% ------------------------------------------------------------------
+\newpage
+\section{什麼可以報帳}
+依「國外出差旅費報支要點」（115/01/01 生效版），於國科會核定額度內覈實報支。
+
+\smallskip
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+& \textbf{項目} & \textbf{規則} & \textbf{憑證} \\
+\midrule
+\Yes & 機票（交通費） & 本國籍航空、經濟艙、台北--維也納來回 & 電子機票＋國際線購票證明單或旅行業代收轉付收據 \\
+\Yes & 當地交通（交通費） & 維也納機場往返（CAT／S-Bahn／機場巴士）等大眾運輸；市區交通票已含在名牌（4/4--10），不需另買 & 原始單據 \\
+\Yes & 國內機場往返 & 依國內出差旅費報支要點 & 依國內規定 \\
+\Yes & 生活費（定額） & 奧地利 \textbf{US\$371／日}（116/01/01 起；之前為 \$325）。住宿 70\%（\$259.7）、膳食 20\%（\$74.2）、零用 10\%（\$37.1）；\textbf{返國當日 30\%}（\$111.3）。只報核定的出差日數，日期以當地時間計 & 定額，一般不需旅館收據\unverified \\
+\Yes & 註冊費（行政費） & 「資料、報名、註冊」可報；須於出發前核定估算 & 原始收據＋信用卡證明 \\
+\Yes & 保險費（辦公費） & 規定應辦理保險 & 保險費原始單據 \\
+\Yes & 手續費 & 護照費、簽證費、結匯手續費、機場服務費；信用卡手續費可併同各該費用報支 & 原始單據 \\
+\Yes & 計程車（雜費） & 禮品交際及雜費（含計程車、租車）合計每日上限 NT\$1,100 & 原始單據 \\
+\Ask & 摘要處理費 APC & \texteuro42.02（未稅），屬投稿費而非註冊費；若 ECSTS 獲補助會退還 & 發票 EGU27-ASG-2026-1151 \\
+\No & EGU 會員費 & \texteuro10 學生會費，非出差費用 & --- \\
+\No & 他人已支付者 & ECSTS 免除的註冊費、退還的 APC 不可重複報；EGU 現金旅費補助須列入經費分攤 & --- \\
+\No & 會議外行程 & 未核定的天數、觀光、個人消費 & --- \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{生活費供膳宿時扣減：}主辦單位供膳宿 $\to$ 只報零用 10\%；只供膳 $\to$ 住宿 70\%＋零用 10\%；只供宿 $\to$ 膳食 20\%＋零用 10\%；部分供餐按早 4\%、午 8\%、晚 8\% 扣。\\
+\textbf{匯率：}出差前 15 日至返國日間有結匯者，用結匯水單匯率；否則用奉派出差日前一日臺灣銀行現金賣出匯率；信用卡支付者可用信用卡結算匯率。歐元收據同理換算。\\
+\textbf{實務：}總花費通常會超過核定額度，結報時依序列機票、註冊費、生活費，報滿核定額即可；不足部分自付或由指導教授計畫支應（須依該計畫規定）。
+
+% ------------------------------------------------------------------
+\section{回國後：出席報告與結報}
+期限：\hard{2027/04/24（六）}（會議 4/9 結束後 15 日內），紙本單據返國後 15 日內交系辦。
+
+\begin{checklist}
+\chk & 出席國際學術會議報告 & 學術研發服務網線上繳交。格式依 \texttt{NSTC Subsidy/} 中的報告範例：表頭（姓名、系所、碩士班、時間地點、核定補助編號、實體／視訊、會議名稱與論文題目中英文），內文六項：一、參加會議經過；二、與會心得；三、考察參觀活動（無則省略）；四、建議；五、攜回資料名稱及內容；六、其他 \\
+\chk & 線上登錄結報經費 & 依實支總額列全部經費，並列明國科會與其他機關（EGU ECSTS）補助項目與金額 \\
+\chk & 國外出差旅費報告表 & 研教組網頁下載 \\
+\chk & 支出憑證粘存單 & 黏貼：電子機票、購票證明／代收轉付收據、登機證存根、註冊費收據＋信用卡證明、保險收據、當地交通收據 \\
+\chk & 附件 & 國科會核准函影本、出差申請單（出發前已簽）、外籍航空申請書（如有）、出席報告已上傳證明 \\
+\chk & 送件流程 & 系辦 e 化報帳 $\to$ 系、院簽核 $\to$ 主計室審核 $\to$ 研教組核對線上金額 $\to$ 學校每月 10 日前函送國科會 $\to$ 國科會撥款（約一個月）$\to$ 出納撥入帳戶 \\
+\chk & 憑證保存 & 自留全部影本；國科會可派員實地查核 \\
+\end{checklist}
+
+\textbf{變更或註銷：}獲補助後非經國科會核准不得變更；變更須於會議前在學術研發服務網申請。若註銷，同年度可再申請其他會議。
+
+% ------------------------------------------------------------------
+\section*{來源}
+\begin{itemize}
+  \item 國科會補助國內研究生出席國際學術會議作業要點（112/03/16 修正，\texttt{NSTC Subsidy/} 內 PDF）；國科會說明頁 \url{https://www.nstc.gov.tw/sci/ch/detail/bf1bf8bd-42b8-4089-aea6-45ed1fcc94bb}
+  \item 自然處補助標準 \url{https://www.nstc.gov.tw/nat/ch/detail/4c7c6587-a6f9-47e0-a495-30539f027410}
+  \item 國外出差旅費報支要點（114/05/13 修正，115/01/01 生效）\url{https://law.dgbas.gov.tw/LawContent.aspx?id=FL017584}
+  \item 國外各地區生活費日支數額表（116/01/01 生效）\url{https://law.dgbas.gov.tw/NewsContent.aspx?id=21777}
+  \item 臺大研教組 出席國際學術會議說明與表單 \url{https://www.aca.ntu.edu.tw/w/aca/GAADService_21071211044877383}（匯率說明仍為舊版）
+  \item 臺大 e 化報帳 \url{https://ntuacc.cc.ntu.edu.tw/acc/index.asp}；主計室報帳專線 (02) 3366-2089
+\end{itemize}
+
+\end{document}
