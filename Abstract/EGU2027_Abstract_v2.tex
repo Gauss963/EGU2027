@@ -1,0 +1,76 @@
+\documentclass[a4paper, 12pt, oneside, onecolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{systeme}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{gensymb}
+\usepackage{indentfirst}
+\usepackage{esint}
+\usepackage{harpoon}
+\usepackage{relsize}
+\usepackage{cite}
+\usepackage{multicol}
+\usepackage[useregional]{datetime2}
+\usepackage[colorlinks = true, linkcolor = blue, hypertexnames = true]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    allcolors=blue	
+}
+\usepackage[super, square]{natbib}
+\usepackage{lipsum}
+\usepackage{epstopdf}
+\usepackage{subfig}
+\usepackage[subfigure]{tocloft}
+\usepackage[affil-it]{authblk}
+\usepackage{siunitx}
+
+
+\newcommand{\cald}{{\rm d}}
+\renewcommand\thesection{\Roman{section}}
+\renewcommand{\thesubsection}{\thesection.\Roman{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\Roman{subsubsection}}
+\newcommand{\keywords}[1]{\textbf{Keywords:} #1}
+
+\geometry{a4paper, scale = 0.90}
+\linespread{1.4}
+\setlength{\parindent}{2em}
+
+
+% \title{Different Slip-weakening Behavior in Laboratory Earthquakes}
+\title{Complex Weakening of Finite Faults Emerging from Simple Friction}
+\author[]{Gauss~T.~Chang}
+\author[]{Chun-Yu~Ke}
+\affil[]{Department of Civil Engineering, National Taiwan University, Taipei, Taiwan}
+%\affil[$\ast$]{Corresponding Author: \texttt{R14521220@ntu.edu.tw}}
+\date{\today}
+\begin{document}
+\maketitle
+\keywords{Laboratory Earthquakes, Slip-weakening, Breakdown Work, Nonlocal Elastic Unloading, Strain Rosettes, Finite-size Effects, LEFM, PMMA fault}
+
+\begin{abstract}
+Earthquake rupture is commonly described by linear elastic fracture mechanics (LEFM), in which energy dissipation is confined to a small cohesive zone near the rupture tip and characterized by the fracture energy, independent of the details of the friction law. Laboratory earthquakes are widely used to constrain this fracture energy, but they occur on faults of limited size loaded by an elastic apparatus. This raises a basic question: does the weakening measured on a laboratory fault directly reflect the friction law, or is it modified by the finite extent of the frictional contact? The answer determines whether laboratory estimates of fracture energy can be applied to natural faults.
+
+We address this question with a dm-scale single-direct-shear polymethyl methacrylate (PMMA) fault consisting of a stationary and a moving block. Normal stresses of 2\textendash 8 MPa are applied over a 50 cm $\times$ 5 cm fault, and a constant shear loading rate at the load point drives stick-slip events that nucleate spontaneously. A dense strain gauge array within 2 mm of the fault records dynamic strain during nucleation, propagation, and arrest, while two strain rosettes resolve the full in-plane strain tensor near the fault. Integrating the rosette records yields local slip histories, so that shear stress and slip are estimated at the same locations and local slip-weakening relations are obtained directly. To isolate the effect of contact length, experiments are repeated on a shorter fault under otherwise identical loading.
+
+The local slip-weakening relations generally show two stages: an initial friction drop followed by a secondary weakening stage that begins once the rupture reaches the edge of the fault and the moving block starts to slide as a whole. This rapid evolution is resolved only by the near-fault measurements and is not visible at the load point. The secondary stage, larger in amplitude than the initial drop, substantially increases the apparent breakdown work, which would be mistaken for fracture energy if attributed entirely to the friction law. Finite-element simulations that use a linear slip-weakening law and incorporate the experimental geometry, elastic properties, and boundary conditions reproduce the secondary weakening stage, indicating that the finite fault modifies the weakening prescribed by the friction law. The simulations also separate fault dissipation from energy released by rigid-body motion of the blocks and unloading of the apparatus.
+
+Our results indicate that this energy release acts as nonlocal elastic unloading at a later stage following the onset of slip, in contrast to the tip-localized dissipation assumed in LEFM. Because the secondary stage begins once the rupture reaches the fault edge, similar nonlocal unloading likely operates on length-limited faults and asperities in nature. Comparing the two fault lengths constrains how this effect scales with contact length, clarifying which aspects of laboratory energy budgets can be transferred to natural faults.
+\end{abstract}
+
+
+\end{document}
+
+
+
+
+
+
+
+
+
