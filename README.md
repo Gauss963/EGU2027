@@ -29,6 +29,8 @@ EGU General Assembly 2027（EGU27，`#EGU27`）的投稿、補助與行前資料
 
 時間為 Vienna 當地時間，括號內為台灣時間。
 
+所有日期與該做的事（訂房、訂機票、NSTC、註冊、報帳、撥款）都整理在 [`Checklist/EGU27-Deadlines.ics`](Checklist/EGU27-Deadlines.ics)，可以匯入行事曆，內含提醒。
+
 | 日期 | 事項 |
 |---|---|
 | 2026-12-01 13:00 CET（20:00） | 補助申請截止（✅ 已申請 ECSTS） |
@@ -75,9 +77,71 @@ EGU General Assembly 2027（EGU27，`#EGU27`）的投稿、補助與行前資料
 
 - **會場**：Austria Center Vienna，在 Vienna International Centre 旁。EGU 已宣布 General Assembly 至少到 2030 年都在 ACV 舉行。
 - **地鐵**：U1 `Kaisermühlen–VIC`（也寫作 `Kaisermühlen/Vienna Int. Centre`）。U1 經過市中心 `Stephansplatz`。
-- **機場到會場**：Vienna Airport Lines 巴士到 `Wien Kaisermühlen VIC`。S-Bahn、CAT、計程車則是到市中心。
+- **機場到會場**：Vienna Airport Bus 3 號線直達 `Kaisermühlen VIC`（約 40 分鐘，每小時一班，單程 €11，26 歲以下學生 €7）。S-Bahn、CAT、計程車則是到市中心；2026-09 至 2027-10 CAT 改由巴士代駛，S7 只開到 St. Marx，REX7 可直達 Hauptbahnhof（轉 U1）。
 - **交通票**：註冊費包含 Vienna core zone 公共交通票，印在名牌上，有效期間 2027-04-04（日）至 04-10（六），不含機場往返。venue 頁面仍寫著 EGU26 的日期，以 registration 頁面為準。
-- **住宿**：建議住 ACV 附近或 U1 沿線，例如 `Praterstern`、`Schwedenplatz`、`Stephansplatz`。訂房前先看可否免費取消、城市稅、到 U1 的步行距離。會議週房價偏高，建議盡早訂。
+
+## 航班
+
+完整內容見 [`Flights/Flights.pdf`](Flights/Flights.pdf)。NSTC 只補助本國籍航空（長榮、華航）的經濟艙。
+
+| 航班 | 日期 | 時間（當地） |
+|---|---|---|
+| 長榮 **BR65** 台北 → 維也納（直飛） | **2027-03-31（三）** | 23:35 起飛，04-01 07:05 抵達 |
+| 長榮 **BR66** 維也納 → 台北（直飛） | **2027-04-12（一）** | 12:30 起飛，04-13 06:30 抵達 |
+
+- BR65 只在週三、五、日飛，BR66 只在週一、四、六飛，可以依需要調整日期。
+- 不要訂到 BR61／BR62：同一條航線，但會經停曼谷。
+- 12/1 長榮官網的來回特價約 NT\$42,000–44,000。建議選可改期的票種。
+- 巴基斯坦對台灣航空公司的飛越許可只到 2027-03-27，4 月的航班可能改道或延誤。
+
+## 住宿
+
+完整比較見 [`Accommodation/Accommodation.pdf`](Accommodation/Accommodation.pdf)。住 11 晚，04-01 入住、04-12 退房；以下是 12/1 看到的單人價格。
+
+| | 選項 | 到會場 | 每晚 |
+|---|---|---|---|
+| ⭐ | **District Living**（套房，有廚房） | 步行 3 分鐘 | **€85**，可免費取消 |
+| | The Social Hub Extended Stay | U1 Praterstern，約 15 分鐘 | €86，可免費取消 |
+| | B&B Hotel Wien-Hbf | U1 直達，約 25 分鐘 | €85，可免費取消 |
+| | PRATER City Rooms（單人房） | 約 25 分鐘 | €47，可免費取消 |
+| | Vienna City Center Hostel（床位） | U1 Praterstern，約 15 分鐘 | €38，可免費取消 |
+| | Motel One Wien-Donau City | 步行 6 分鐘 | €127，不可退 |
+
+- **建議現在就訂 District Living 的免費取消方案**：它和遠一點的旅館價格差不多，但可以走路到會場，有廚房也能省 11 天的餐費。部分價格是黑五特價，之後可能會漲。
+- **官方合作**：EGU 唯一的官方住宿合作夥伴是 Mondial Congress & Events。自稱「EHS」或「EHM」來推銷住宿的電話或 email 是詐騙。
+- **早上抵達**：飛機 07:05 到，但入住通常要等到 14:00，可以先寄放行李，或多訂 03-31 一晚（約 NT\$3,100）。
+- **城市稅**：維也納城市稅 5%，Booking.com 的總價通常已經包含。
+- **報帳**：住宿屬於 NSTC 的定額生活費，不需要旅館收據。
+- **床位**：很多 hostel 在 04-01 已經沒有空位。
+
+## 預算與經費
+
+完整估算見 [`Expenses/Expenses.pdf`](Expenses/Expenses.pdf)。匯率以 €1 = NT\$36.5、US\$1 = NT\$33.4 計算。
+
+| 標準方案（District Living、長榮直飛、03-31 至 04-13） | NT\$ |
+|---|---|
+| 會議部分：如果只走最短行程（04-03 至 04-10 在維也納）會花的錢，含機票、註冊費、7 晚住宿、8 天餐費、保險、海報 | 87,900 |
+| 個人部分：多出來的 4 晚住宿、4 天餐費、交通與旅遊 | 25,200 |
+| **總計** | **113,100** |
+
+省錢版約 NT\$89,000，舒適版約 NT\$145,500。
+
+**要向指導教授申請的計畫經費 = 會議部分 − NSTC − ECSTS**。個人部分在任何情況都要自付。
+
+| 情境 | 向指導教授申請 |
+|---|---|
+| NSTC 5.5 萬 + ECSTS（含 €400 現金） | 約 NT\$11,000 |
+| **NSTC 5 萬 + ECSTS（含 €400 現金）** | **約 NT\$16,000** |
+| NSTC 5 萬 + ECSTS（只有減免，沒有現金） | 約 NT\$30,600 |
+| **NSTC 5 萬，沒有 ECSTS** | **約 NT\$37,900** |
+| NSTC 4 萬，沒有 ECSTS | 約 NT\$47,900 |
+| 只有 ECSTS | 約 NT\$66,000 |
+| 兩者都沒有 | 約 NT\$87,900 |
+
+- **ECSTS**：免註冊費、退 APC，加起來約 NT\$7,400；另有最高 €400 的旅費補助，由委員會決定。全部加起來最多約 NT\$22,000。
+- **NSTC**：部分補助，依實支報銷，以核定額為上限。依作業要點第六點，不足的部分學校可以用自籌款或計畫經費支應，但每一個經費來源都要申報。
+- **報帳規則的上限比實際花費高**：生活費是定額（奧地利每天 US\$371），所以依規定，NSTC 加計畫最多可報約 NT\$143,000，比實際花費高。上表用的是實際缺口，比較保守；要不要報滿由指導教授決定。
+- **錢要先墊**：約 NT\$113,000 要先自己付，NSTC 與計畫經費大約從 5 月開始撥款。
 
 ## Letter of invitation
 
@@ -130,6 +194,7 @@ EGU General Assembly 2027（EGU27，`#EGU27`）的投稿、補助與行前資料
 | `Abstract/` | EGU27-896 摘要（LaTeX 與 PDF） |
 | `Checklist/timeline.tex` | 完整時程、台灣時間截止、費用 |
 | `Checklist/Checklist.tex` | 分階段待辦：會員、摘要、補助、註冊、NSTC、旅行、報告 |
+| `Checklist/EGU27-Deadlines.ics` | 行事曆檔：26 個日期與待辦，含提醒，可匯入 Apple／Google Calendar |
 | `Checklist/NSTC-subsidy.tex` | NSTC 補助：步驟、文件、報帳（中文，需 PingFang TC 字型，CI 會略過） |
 | `Flights/Flights.tex` | 長榮／華航台北–維也納直飛班表、行程方案（建議 3/31 去、4/12 回）、NSTC 機票報帳 |
 | `Accommodation/Accommodation.tex` | 維也納住宿選項（4 個等級，建議 District Living，ACV 旁、可免費取消） |
