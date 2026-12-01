@@ -131,6 +131,7 @@ EGU General Assembly 2027（EGU27，`#EGU27`）的投稿、補助與行前資料
 | `Checklist/timeline.tex` | 完整時程、台灣時間截止、費用 |
 | `Checklist/Checklist.tex` | 分階段待辦：會員、摘要、補助、註冊、NSTC、旅行、報告 |
 | `Checklist/NSTC-subsidy.tex` | NSTC 補助：步驟、文件、報帳（中文，需 PingFang TC 字型，CI 會略過） |
+| `Flights/Flights.tex` | 長榮／華航台北–維也納直飛班表、行程方案（建議 3/31 去、4/12 回）、NSTC 機票報帳 |
 | `Invoice/` | APC 與會員發票 |
 | `NSTC Subsidy/` | NSTC 規定、報告範例、有助於審查之文件 |
 | `Slide/` | EGU27 logo 模板 |

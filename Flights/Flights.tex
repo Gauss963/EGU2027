@@ -1,0 +1,155 @@
+\documentclass[a4paper, 11pt, oneside]{article}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+\geometry{a4paper, margin = 2cm}
+\setlength{\parindent}{0pt}
+\setlist{nosep, leftmargin = 1.5em}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\chk}{$\square$}
+\newcommand{\done}{$\boxtimes$}
+\newcommand{\hard}[1]{\textcolor{red}{\textbf{#1}}}
+\newcommand{\soft}[1]{\textcolor{BurntOrange}{\textbf{#1}}}
+\newcommand{\opt}[1]{\textcolor{ForestGreen}{#1}}
+\newcommand{\best}{\textcolor{ForestGreen}{\textbf{Recommended}}}
+\newcommand{\unverified}{\textcolor{red}{\textsuperscript{\textdagger}}}
+
+% One stage = one checklist table
+\newenvironment{checklist}{%
+  \par\smallskip
+  \tabularx{\textwidth}{@{}l >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X@{}}
+  \toprule
+  & \textbf{Item} & \textbf{Requirement / note} \\
+  \midrule}{%
+  \bottomrule
+  \endtabularx\par\medskip}
+
+\title{EGU27 Flights\\\large Taipei (TPE) -- Vienna (VIE), EGU27 4--9 April 2027}
+\author{Gauss T. Chang}
+\date{Schedules checked on 2026/12/01 (EVA Air official timetable; China Airlines via third-party data)}
+
+\begin{document}
+\maketitle
+
+\textbf{Constraints.} NSTC pays airfare only on a Taiwanese carrier (EVA Air or China Airlines), economy class.
+\textbf{Preference.} EVA Air, nonstop; arrive a few days early and leave a few days late.
+\unverified\ = not from an official 2027 timetable; re-check before booking.
+All times are local. Vienna switches to summer time (CEST, UTC+2) on Sun 28 Mar 2027, so it is 6 h behind Taipei during the trip.
+
+% ======================================================================
+\section*{1. Nonstop Schedules (summer 2027, from 28 Mar)}
+
+\begin{tabularx}{\textwidth}{@{}l l l l l >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Flight} & \textbf{Route} & \textbf{Days} & \textbf{Departs} & \textbf{Arrives} & \textbf{Notes} \\
+\midrule
+\textbf{BR65} & TPE $\to$ VIE & Wed, Fri, Sun & 23:35 & 07:05 +1 & EVA Air, 13 h 30, Boeing 787-9 (business / premium economy / economy) \\
+\textbf{BR66} & VIE $\to$ TPE & Mon, Thu, Sat & 12:30 & 06:30 +1 & EVA Air, 12 h 00, Boeing 787-9 \\
+\midrule
+CI63\unverified & TPE $\to$ VIE & Mon, Wed, Thu, Sun & 23:35 & 06:50 +1 & China Airlines, A350-900; winter 2026/27 times \\
+CI64\unverified & VIE $\to$ TPE & Mon, Tue, Thu, Fri & 11:00 & 05:35 +1 & China Airlines, A350-900; winter 2026/27 times \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\begin{itemize}
+  \item \textbf{EVA:} official timetable, summer 2027 already loaded; booking open (advertised round-trip deals from about NT\$42,000--44,000 on 2026/12/01). \hard{Do not book BR61/BR62}: same route but they stop in Bangkok (16--17 h). Some sites wrongly list them as ``direct''.
+  \item \textbf{China Airlines:} the official 2027 timetable could not be checked. The days and times above are the current winter schedule; summer 2026 times differed by up to 25 min. Use only as a backup.
+  \item \textbf{Starlux:} no Vienna route.
+\end{itemize}
+
+% ======================================================================
+\section*{2. Itinerary Options (EVA nonstop)}
+
+Conference: \textbf{Sun 4 Apr -- Fri 9 Apr 2027}. BR65 arrives at 07:05, so the arrival day is usable after a short rest.
+
+\smallskip
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Option} & \textbf{Outbound BR65} & \textbf{Return BR66} & \textbf{Free time in Europe} \\
+\midrule
+A: shortest & Fri 2 Apr 23:35 TPE $\to$ \newline Sat 3 Apr 07:05 VIE & Sat 10 Apr 12:30 VIE $\to$ \newline Sun 11 Apr 06:30 TPE & 1 day before (Sat 3 Apr); none after. Tight with jet lag before a 6-day meeting \\
+\addlinespace
+\textbf{B: \best} & \textbf{Wed 31 Mar} 23:35 TPE $\to$ \newline \textbf{Thu 1 Apr} 07:05 VIE & \textbf{Mon 12 Apr} 12:30 VIE $\to$ \newline \textbf{Tue 13 Apr} 06:30 TPE & 3 days before (Thu 1 -- Sat 3 Apr) to recover and sightsee; 2 days after (Sat 10 -- Sun 11 Apr) plus Monday morning \\
+\addlinespace
+C: longest & Sun 28 Mar 23:35 TPE $\to$ \newline Mon 29 Mar 07:05 VIE & Thu 15 Apr 12:30 VIE $\to$ \newline Fri 16 Apr 06:30 TPE & 6 days before; 5 days after. Room for a side trip (Salzburg, Budapest, Prague) \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+Mixing is fine: e.g.\ B outbound with C return. Every Wed, Fri and Sun has a BR65; every Mon, Thu and Sat has a BR66.
+
+% ======================================================================
+\section*{3. Recommended Plan (Option B)}
+
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Date} & \textbf{Where} & \textbf{Plan} \\
+\midrule
+Wed 31 Mar & Taipei & BR65 departs TPE 23:35 (be at the airport by about 21:30) \\
+Thu 1 Apr & Vienna & Arrive 07:05; airport bus to Kaiserm\"uhlen VIC or train to the centre; light day, beat jet lag \\
+Fri 2 -- Sat 3 Apr & Vienna & Sightseeing; final check of slides / poster; collect badge if early pick-up opens \\
+Sun 4 -- Fri 9 Apr & ACV & \textbf{EGU27} (transport ticket on badge valid Sun 4 -- Sat 10 Apr) \\
+Sat 10 -- Sun 11 Apr & Vienna / day trip & Free days (Bratislava, Wachau valley, Salzburg) \\
+Mon 12 Apr & Vienna & BR66 departs VIE 12:30 (be at the airport by about 10:00) \\
+Tue 13 Apr & Taipei & Arrive 06:30 \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{Good to know:}
+\begin{itemize}
+  \item Easter 2027 is Sun 28 Mar; Easter Monday (29 Mar) is a public holiday in Austria, so shops close. Only matters for Option C.
+  \item Vienna hotels are expensive in EGU week. Book refundable rooms early, near ACV or on U1.
+  \item Airport transport is \emph{not} covered by the badge ticket.
+\end{itemize}
+
+% ======================================================================
+\section*{4. NSTC Reimbursement and Extra Days}
+
+\begin{checklist}
+\chk & Carrier and class & EVA or China Airlines only, economy. Any other carrier needs the foreign-airline form approved \emph{before} flying \\
+\chk & Receipts & E-ticket + EVA ``international ticket purchase certificate'' (or travel agency receipt), buyer \textbf{National Taiwan University} (Chinese name), tax ID \textbf{03734301}; keep boarding passes \\
+\chk & Extra days\unverified & Per diem (US\$371/day for Austria) covers only the approved trip days. Vacation days are at your own cost. If the extended ticket costs more than one for the conference dates, the difference is usually self-paid; some departments ask for a travel-agency quote for the conference-only dates. \textbf{Confirm with NTU's graduate-affairs office (ext.\ 409) before booking} \\
+\chk & Travel request & State the dates you will claim on the travel request form, signed by your advisor before departure \\
+\chk & Budget & The fare (about NT\$42,000--44,000) alone uses most of a typical NSTC award (NT\$40,000--55,000) \\
+\end{checklist}
+
+% ======================================================================
+\section*{5. Booking Checklist}
+
+\begin{checklist}
+\chk & When & After the acceptance letter (4--5 Feb 2027) at the latest; earlier gives better fares. Prefer a fare that allows date changes or refunds \\
+\chk & Flight numbers & Check the booking shows \textbf{BR65 / BR66} (nonstop), not BR61 / BR62 (via Bangkok) \\
+\chk & Name & Exactly as in passport \\
+\chk & Seat and meals & Choose seat at booking or at 48 h check-in \\
+\chk & Re-check schedule & About 2 weeks before departure; EVA times can still change \\
+\end{checklist}
+
+% ======================================================================
+\section*{6. Risks to Watch}
+\begin{itemize}
+  \item \textbf{Pakistan airspace:} Pakistan briefly closed its airspace to Taiwanese airlines in late October 2026 (one BR65 was cancelled, others re-routed). The renewed permission runs to \textbf{27 Mar 2027}, the day before summer schedules start. If it is not extended, April flights may be re-routed, take longer, or be disrupted. Another reason to buy a changeable fare.
+  \item \textbf{Low frequency:} only 3 EVA nonstops a week. A cancellation can mean a 2--3 day wait or a Bangkok routing (BR61/62).
+  \item \textbf{Entry:} Taiwan passport, Schengen visa-free; check whether the EU ETIAS travel authorisation is required by April 2027\unverified.
+\end{itemize}
+
+% ======================================================================
+\section*{Sources}
+\begin{itemize}
+  \item EVA Air flight schedules (official, queried 2026/12/01): \url{https://booking.evaair.com/flyeva/eva/b2c/flight-schedules.aspx?lang=en-global}
+  \item AeroRoutes, EVA Vienna nonstop 3x weekly 787-9 (2025/09/19): \url{https://www.aeroroutes.com/eng/250918-brnw25vie}
+  \item China Airlines current CI63 / CI64 times: Trip.com flight status; Wego schedules (2026/11/02)
+  \item Pakistan airspace: aeroTELEGRAPH (2026/10/29); Arab News Pakistan (2026/10/28)
+  \item NSTC and travel-expense rules: \texttt{Checklist/NSTC-subsidy.pdf}
+\end{itemize}
+
+\end{document}
