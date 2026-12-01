@@ -1,0 +1,126 @@
+% 國家科學及技術委員會補助國內研究生出席國際學術會議報告
+% 格式依國科會「出席報告範例.pdf」（本資料夾）：表頭＋六項內容。
+% 繳交：會議結束後 15 日內（2027-04-24）於學術研發服務網線上繳交。
+% 標 \fillin{...} 的地方是待填內容；填完後搜尋 "fillin" 確認沒有遺漏。
+\documentclass[a4paper, 12pt, oneside]{article}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{xeCJK}
+\usepackage[hidelinks]{hyperref}
+
+% 標楷體（macOS 內建 BiauKaiTC；Windows 為 DFKai-SB）＋ Times New Roman。
+% 標楷體沒有粗體，用 AutoFakeBold 產生標題粗體。
+\setmainfont{Times New Roman}
+\setCJKmainfont[AutoFakeBold = 2.5]{BiauKaiTC}
+\setCJKsansfont[AutoFakeBold = 2.5]{BiauKaiTC}
+\setCJKmonofont{BiauKaiTC}
+\xeCJKsetup{CJKecglue = {\hskip 0.15em plus 0.05em}}
+
+\geometry{a4paper, margin = 2cm}
+\setlength{\parindent}{2em}
+\linespread{1.3}
+\setlist{nosep, leftmargin = 2em}
+\renewcommand{\arraystretch}{1.6}
+
+\newcommand{\fillin}[1]{\textcolor{red}{〔#1〕}}   % 待填；完成後刪除 \fillin{\quad}
+\newcommand{\chk}{$\square$}
+\newcommand{\done}{$\boxtimes$}
+\newcommand{\sect}[1]{\par\medskip\noindent\textbf{#1}\par\smallskip}
+
+\pagestyle{plain}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries 國家科學及技術委員會補助國內研究生出席國際學術會議報告}
+\end{center}
+
+\hfill \fillin{繳交日期} 年 \fillin{\quad} 月 \fillin{\quad} 日
+
+\smallskip
+\noindent
+\begin{tabularx}{\textwidth}{|>{\centering\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}X|>{\centering\arraybackslash}p{2.0cm}|>{\raggedright\arraybackslash}p{5.0cm}|}
+\hline
+研究生姓名 & \fillin{中文姓名} & 就讀校院\newline（科系所） & 國立臺灣大學\newline 土木工程學系研究所\newline \chk\ 博士班研究生\newline \done\ 碩士班研究生 \\
+\hline
+時間\newline 地點 & 2027 年 4 月 4 日至 4 月 9 日\newline 奧地利維也納 Austria Center Vienna & 本會核定\newline 補助編號 & \fillin{核定補助編號}\newline 會議參與方式：\newline \done\ 實體會議\quad \chk\ 視訊會議 \\
+\hline
+會議名稱 & \multicolumn{3}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth-2.6cm-6\tabcolsep-4\arrayrulewidth\relax}|}{%
+（中文）2027 年歐洲地球科學聯盟大會\newline
+（英文）EGU General Assembly 2027} \\
+\hline
+發表論文題目 & \multicolumn{3}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth-2.6cm-6\tabcolsep-4\arrayrulewidth\relax}|}{%
+（中文）\fillin{確認譯名}有限斷層之複雜弱化源自簡單的局部摩擦\newline
+（英文）Complex Weakening of Finite Faults Emerging from Simple Local Friction} \\
+\hline
+\end{tabularx}
+
+\bigskip
+\noindent 報告內容應包括下列各項：
+
+% ----------------------------------------------------------------------
+\sect{一、參加會議經過}
+
+歐洲地球科學聯盟（European Geosciences Union, EGU）大會為歐洲規模最大的地球科學國際會議，涵蓋地球、行星與太空科學，2027 年大會於 4 月 4 日至 9 日在奧地利維也納 Austria Center Vienna 以實體與線上方式舉行。本人以第一作者暨報告人身分發表論文 EGU27-896（共同作者：Chun-Yu Ke，\fillin{中文姓名}），於 SM4.1「Source physics of earthquakes and insights into slow-to-fast earthquakes」議程中以\fillin{口頭／海報／PICO}形式報告。
+
+\smallskip
+\noindent
+\begin{tabularx}{\textwidth}{|>{\centering\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{日期} & \textbf{行程與參與內容} \\
+\hline
+4/3（六） & 抵達維也納\fillin{依實際報帳日期調整} \\
+\hline
+4/4（日） & 報到、領取名牌；\fillin{開幕或當日參與議程} \\
+\hline
+4/5（一） & \fillin{參與之議程、演講} \\
+\hline
+4/6（二） & \fillin{\quad} \\
+\hline
+4/7（三） & \fillin{\quad} \\
+\hline
+4/8（四） & \fillin{\quad} \\
+\hline
+4/9（五） & \fillin{\quad} \\
+\hline
+4/10（六） & 搭機返國\fillin{依實際報帳日期調整} \\
+\hline
+\end{tabularx}
+
+\smallskip
+\fillin{本人報告之時間、地點與形式（letter of schedule）；報告內容摘要：實驗設置（dm 尺度 PMMA 單剪斷層、近斷層應變規陣列與兩組應變花）、主要結果（局部滑移弱化關係與斷層尺度二次弱化之比較、斷層長度效應、有限元素模擬之能量分配）；現場提問與討論重點。}
+
+% ----------------------------------------------------------------------
+\sect{二、與會心得}
+
+\fillin{本次會議的主要收穫，例如：(1) 與實驗地震、破裂動力學、摩擦定律研究者交流之內容與具體建議；(2) 聽取之重要報告及其對本研究的啟發；(3) 對研究方向（應變花滑移反演、斷層長度效應、實驗與自然地震之尺度轉換）的修正或延伸；(4) 國際交流與後續合作機會。}
+
+% ----------------------------------------------------------------------
+\sect{三、考察參觀活動（無是項活動者省略）}
+
+\fillin{若無，刪除本節。}
+
+% ----------------------------------------------------------------------
+\sect{四、建議}
+
+\fillin{例如：鼓勵研究生出席國際會議發表、建議持續補助；對國內相關研究（實驗地震學、斷層力學）發展之建議；對未來參加者之實務建議（提早訂房、報告準備等）。}
+
+% ----------------------------------------------------------------------
+\sect{五、攜回資料名稱及內容}
+
+\begin{enumerate}[label=\arabic*.]
+  \item EGU27-896 摘要及\fillin{海報／簡報}檔案。
+  \item EGU General Assembly 2027 大會議程（線上 programme）及 SM4.1 議程摘要。
+  \item \fillin{其他相關論文、資料或聯絡資訊}
+\end{enumerate}
+
+% ----------------------------------------------------------------------
+\sect{六、其他}
+
+\fillin{例如：經費來源說明（本會補助、EGU Roland Schlich Travel Support、指導教授計畫經費之分攤）、附件（照片、報告檔案）。若無，可省略。}
+
+\end{document}

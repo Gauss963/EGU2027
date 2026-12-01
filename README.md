@@ -200,6 +200,7 @@ EGU General Assembly 2027（EGU27，`#EGU27`）的投稿、補助與行前資料
 | `Accommodation/Accommodation.tex` | 維也納住宿選項（4 個等級，建議 District Living，ACV 旁、可免費取消） |
 | `Expenses/Expenses.tex` | 台幣花費預估、補助情境、需向指導教授申請的計畫經費 |
 | `Invoice/` | APC 與會員發票 |
+| `NSTC Subsidy/NSTC-Report.tex` | NSTC 出席國際學術會議報告樣板（標楷體＋Times New Roman，紅色〔〕為待填；CI 會略過） |
 | `NSTC Subsidy/` | NSTC 規定、報告範例、有助於審查之文件 |
 | `Slide/` | EGU27 logo 模板 |
 
@@ -212,3 +213,5 @@ EGU General Assembly 2027（EGU27，`#EGU27`）的投稿、補助與行前資料
 ```
 
 每次 push 到 `main` 且有改到 `.tex`／`.bib`，GitHub Actions（`.github/workflows/build.yml`）會跑同一個 script，並把更新的 PDF commit 回 `main`。
+
+中文文件（`Checklist/NSTC-subsidy.tex` 用蘋方、`NSTC Subsidy/NSTC-Report.tex` 用標楷體）需要的字型 CI 機器上沒有，會被略過；修改後請先在本機編譯再 commit。
