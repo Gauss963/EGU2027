@@ -1,0 +1,138 @@
+\documentclass[a4paper, 11pt, oneside]{article}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\geometry{a4paper, margin = 2cm}
+\setlength{\parindent}{0pt}
+\setlist{nosep, leftmargin = 1.5em}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\hard}[1]{\textcolor{red}{\textbf{#1}}}
+\newcommand{\soft}[1]{\textcolor{BurntOrange}{\textbf{#1}}}
+\newcommand{\good}[1]{\textcolor{ForestGreen}{\textbf{#1}}}
+\newcommand{\unverified}{\textcolor{red}{\textsuperscript{\textdagger}}}
+
+\title{EGU27 Expense Estimate\\\large Trip 31 Mar -- 13 Apr 2027 (Taipei time), all amounts in NT\$}
+\author{Gauss T. Chang}
+\date{Estimated on 2026/12/01; generated from one set of assumptions (Section 5)}
+
+\begin{document}
+\maketitle
+\section*{Summary}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+\toprule
+\textbf{Standard plan (District Living, EVA nonstop, 31 Mar -- 13 Apr)} & \textbf{NT\$} \\ \midrule
+Conference part (what would be spent on the shortest trip, 3--10 Apr in Vienna) & 87,900 \\
+Personal part (extra days for travel and sightseeing) & 25,200 \\
+\textbf{Total trip} & \textbf{113,100} \\
+\midrule
+Ask advisor for (conference part not covered) --- NSTC NT\$50,000 + ECSTS granted & \hard{16,000} \\
+Ask advisor for (conference part not covered) --- NSTC NT\$50,000, no ECSTS & \hard{37,900} \\
+Ask advisor for (conference part not covered) --- ECSTS only, no NSTC & \hard{66,000} \\
+Ask advisor for (conference part not covered) --- Neither & \hard{87,900} \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+The personal part (NT\$25,200) is yours in every scenario: grants and project funds may only pay for the conference trip itself.
+
+\section*{1. Itemised Costs (Standard plan)}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+\toprule
+\textbf{Conference part} & \textbf{NT\$} \\ \midrule
+Airfare EVA BR65/BR66, economy & 44,000 \\
+EGU registration (master student, on site, \texteuro160) & 5,800 \\
+APC \texteuro42.02 (already paid) & 1,500 \\
+Lodging, 7 nights (3--9 Apr), \texteuro85/night & 21,700 \\
+Food, 8 days (3--10 Apr), \texteuro35/day & 10,200 \\
+Airport bus VIE, 2 $\times$ \texteuro11 & 800 \\
+Taoyuan Airport MRT, 2 $\times$ NT\$160 & 300 \\
+Travel insurance (2 weeks) & 2,000 \\
+Poster / printing & 1,000 \\
+eSIM / mobile data & 500 \\
+\midrule
+\textbf{Subtotal} & \textbf{87,900} \\
+\midrule
+\textbf{Personal part} & \textbf{NT\$} \\ \midrule
+Lodging, 4 extra nights (1, 2, 10, 11 Apr) & 12,400 \\
+Food, 4 extra days (1, 2, 11, 12 Apr) & 5,100 \\
+Vienna transit outside badge validity (7-day + 24h ticket) & 1,500 \\
+Day trips and sightseeing (Bratislava, Salzburg, museums), \texteuro160 & 5,800 \\
+EGU student membership 2027 (\texteuro10, already paid) & 400 \\
+\midrule
+\textbf{Subtotal} & \textbf{25,200} \\
+\midrule
+\textbf{Total} & \textbf{113,100} \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+Not included: an extra night on 31 Mar for an early room (+NT\$3,100), ETIAS (not expected to apply in April 2027), souvenirs.
+
+\section*{2. Three Spending Levels}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X r r r@{}}
+\toprule
+\textbf{Level} & \textbf{Assumptions} & \textbf{Conference} & \textbf{Personal} & \textbf{Total} \\ \midrule
+Budget & PRATER City Rooms single, supermarket + cheap lunches; airfare NT\$42,400; \texteuro47/night; \texteuro25/day & 73,700 & 15,300 & \textbf{89,000} \\
+Standard & District Living studio, lunch menu + simple dinner; airfare NT\$44,000; \texteuro85/night; \texteuro35/day & 87,900 & 25,200 & \textbf{113,100} \\
+Comfort & Motel One Donau City, restaurant meals; airfare NT\$50,000; \texteuro127/night; \texteuro45/day & 107,600 & 37,900 & \textbf{145,500} \\
+\bottomrule
+\end{tabularx}
+
+\section*{3. Funding Scenarios}
+\textbf{Possible support.}
+\begin{itemize}
+  \item \textbf{ECSTS} (result 11 Jan): registration waived, APC refunded, travel support up to \texteuro400 at the committee's discretion. Worth up to NT\$22,000; NT\$7,400 if no cash part.
+  \item \textbf{NSTC} (apply by 26 Feb): partial subsidy; recent awards for EGU in NTU Civil Engineering NT\$40,000--50,000, NSTC natural-sciences standard for Europe NT\$55,000. Paid after the trip, against receipts.
+  \item \textbf{Advisor's project}: may pay the rest of the conference part (NSTC rule 6(2) allows the institution to cover the shortfall from its own or project funds). Every source must be declared.
+\end{itemize}
+
+\textbf{Amount to ask the advisor for} = conference part $-$ NSTC $-$ ECSTS (never below 0).
+
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r r r@{}}
+\toprule
+\textbf{Scenario} & \textbf{Budget} & \textbf{Standard} & \textbf{Comfort} \\ \midrule
+1. NSTC 55k + ECSTS (\texteuro400) & 0 & \textbf{11,000} & 30,600 \\
+2. NSTC 50k + ECSTS (\texteuro400) & 1,700 & \textbf{16,000} & 35,600 \\
+3. NSTC 50k + ECSTS (waivers only) & 16,300 & \textbf{30,600} & 50,200 \\
+4. NSTC 50k, no ECSTS & 23,700 & \textbf{37,900} & 57,600 \\
+5. NSTC 40k, no ECSTS & 33,700 & \textbf{47,900} & 67,600 \\
+6. ECSTS (\texteuro400), no NSTC & 51,700 & \textbf{66,000} & 85,600 \\
+7. No NSTC, no ECSTS & 73,700 & \textbf{87,900} & 107,600 \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{What you pay yourself} (personal part, all scenarios): Budget NT\$15,300, Standard NT\$25,200, Comfort NT\$37,900.
+
+\section*{4. Upper Limit Under the Travel-Expense Rules}
+Government-funded travel is reimbursed with a \textbf{fixed per diem} (Austria US\$371/day: 70\% lodging, 20\% meals, 10\% incidentals), not actual hotel and food receipts. For the conference trip (3--9 Apr full days, 10 Apr return day at 30\%) the per diem is US\$2,708.3 $\approx$ NT\$90,500.
+
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r r@{}}
+\toprule
+& \textbf{No ECSTS} & \textbf{ECSTS granted} \\ \midrule
+Maximum claimable for the conference trip (airfare + registration + per diem + airport transport + insurance), Standard airfare & 143,400 & 137,600 \\
+Your estimated actual conference spending & 87,900 & 80,600 \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+So the rules would allow NSTC + project to pay more than you actually spend, because the per diem is generous compared with a \texteuro85 studio and self-catering. Whether to claim the full per diem or only your actual shortfall is your advisor's decision (and depends on the project budget). The table in Section 3 uses the \emph{actual} shortfall, which is the safer amount to ask for.
+
+\section*{5. Assumptions}
+\begin{itemize}
+  \item Exchange rates: \texteuro1 = NT\$36.5, US\$1 = NT\$33.4 (mid-market 35.82 / 32.89 on 2026/12/01, plus about 2\% for the bank's cash selling rate). Each NT\$1 change in the EUR rate moves the Standard total by about NT\$1,800.
+  \item Flights: EVA BR65 Wed 31 Mar, BR66 Mon 12 Apr (\texttt{Flights/Flights.pdf}). Airfare from EVA's advertised round-trip deals on 2026/12/01 (NT\$42,419--44,151).
+  \item Lodging: free-cancellation rates seen on 2026/12/01 (\texttt{Accommodation/Accommodation.pdf}); Standard = District Living \texteuro933 for 11 nights.
+  \item Conference part = what the shortest itinerary (arrive 3 Apr, leave 10 Apr) would cost; extra nights, meals, sightseeing and transit on 1--2 and 10--12 Apr are personal. Same airfare assumed for both itineraries\unverified; if the longer itinerary costs more, the difference is personal.
+  \item EGU badge includes the Vienna core-zone transport ticket for 4--10 Apr and two coffee breaks a day; no meals.
+  \item NSTC and advisor payments come after the trip: you pay everything up front (about NT\$113,100 by April) and are reimbursed from about May.
+\end{itemize}
+
+\end{document}
